@@ -1,0 +1,28 @@
+
+# Java / Maven
+backend/target/
+*.class
+*.jar
+
+# Angular / Node
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Environnement et secrets
+.env
+.env.*
+!.env.example
+
+# Mac
+.DS_Store
+
+# Logs
+*.log
