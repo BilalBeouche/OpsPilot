@@ -18,6 +18,7 @@ frontend/.angular/
 
 # Environnement et secrets
 .env
+**/.env
 .env.*
 !.env.example
 
